@@ -1,0 +1,6 @@
+{
+  "name": "OpenCode Studio",
+  "description": "A model-agnostic autonomous coding agent platform supporting Gemini and Ollama with sandboxed workspace execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
